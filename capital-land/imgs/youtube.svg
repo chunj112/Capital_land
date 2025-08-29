@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="51" height="50" viewBox="0 0 51 50">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_461" data-name="Rectangle 461" width="28" height="28" transform="translate(1881 346)" fill="#fff" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="youtube" transform="translate(-10504 605)">
+    <rect id="Rectangle_453" data-name="Rectangle 453" width="51" height="50" transform="translate(10504 -605)" fill="#f61c0d"/>
+    <g id="Mask_Group_48" data-name="Mask Group 48" transform="translate(8635 -940)" clip-path="url(#clip-path)">
+      <path id="youtube-2" data-name="youtube" d="M22.185,4.093H5.815A5.815,5.815,0,0,0,0,9.909v8.183a5.815,5.815,0,0,0,5.815,5.815h16.37A5.815,5.815,0,0,0,28,18.092V9.909A5.815,5.815,0,0,0,22.185,4.093ZM18.252,14.4,10.6,18.05a.307.307,0,0,1-.44-.277V10.241a.307.307,0,0,1,.446-.274l7.657,3.88A.307.307,0,0,1,18.252,14.4Z" transform="translate(1881 346)" fill="#fff"/>
+    </g>
+  </g>
+</svg>

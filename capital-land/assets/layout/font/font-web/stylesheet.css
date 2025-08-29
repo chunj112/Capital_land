@@ -1,0 +1,27 @@
+@font-face {
+    font-family: 'HK Nova';
+    src: url('HKNova-Bold.woff2') format('woff2'),
+        url('HKNova-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Arsenal';
+    src: url('Arsenal-Bold.woff2') format('woff2'),
+        url('Arsenal-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'HK Nova';
+    src: url('HKNova-Regular.woff2') format('woff2'),
+        url('HKNova-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+

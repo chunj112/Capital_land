@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="51" height="52" viewBox="0 0 51 52">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_450" data-name="Rectangle 450" width="34" height="34" transform="translate(1162 1133)" fill="#fff" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="Group_2069" data-name="Group 2069" transform="translate(-7682 -772)">
+    <path id="Rectangle_445" data-name="Rectangle 445" d="M0,0H49a2,2,0,0,1,2,2V52a0,0,0,0,1,0,0H2a2,2,0,0,1-2-2V0A0,0,0,0,1,0,0Z" transform="translate(7682 772)" fill="#8e8e8e"/>
+    <g id="Mask_Group_42" data-name="Mask Group 42" transform="translate(6528 -352)" clip-path="url(#clip-path)">
+      <g id="city-buildings-silhouette" transform="translate(1162 1133)">
+        <g id="location-city">
+          <path id="Path_464" data-name="Path 464" d="M22.368,16.105V5.368L17,0,11.632,5.368V8.947H.895V34H33.105V16.105ZM8.053,30.421H4.474V26.842H8.053Zm0-7.158H4.474V19.684H8.053Zm0-7.158H4.474V12.526H8.053ZM18.789,30.421H15.211V26.842h3.579Zm0-7.158H15.211V19.684h3.579Zm0-7.158H15.211V12.526h3.579Zm0-7.158H15.211V5.368h3.579ZM29.526,30.421H25.947V26.842h3.579Zm0-7.158H25.947V19.684h3.579Z" fill="#fff"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

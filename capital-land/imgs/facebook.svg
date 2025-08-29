@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="51" height="49" viewBox="0 0 51 49">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_455" data-name="Rectangle 455" width="28" height="28" transform="translate(-0.112 -0.462)" fill="url(#linear-gradient)"/>
+    </clipPath>
+  </defs>
+  <g id="facebook" transform="translate(-10504 654)">
+    <path id="Rectangle_452" data-name="Rectangle 452" d="M4,0H51a0,0,0,0,1,0,0V49a0,0,0,0,1,0,0H0a0,0,0,0,1,0,0V4A4,4,0,0,1,4,0Z" transform="translate(10504 -654)" fill="#004289"/>
+    <g id="Mask_Group_44" data-name="Mask Group 44" transform="translate(10516.112 -642.538)" clip-path="url(#clip-path)">
+      <g id="facebook-app-symbol" transform="translate(6.663 0.031)">
+        <path id="f_1_" d="M15.069,27.592V15.007h4.223l.634-4.906H15.069V6.969c0-1.42.393-2.388,2.431-2.388h2.6V.192A35.2,35.2,0,0,0,16.313,0C12.568,0,10,2.286,10,6.483V10.1H5.769v4.906H10V27.592Z" transform="translate(-5.769)" fill="url(#linear-gradient)"/>
+      </g>
+    </g>
+  </g>
+</svg>

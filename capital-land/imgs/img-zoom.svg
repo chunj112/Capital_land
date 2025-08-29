@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="44" height="44" viewBox="0 0 44 44">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_546" data-name="Rectangle 546" width="20" height="20" transform="translate(0.127 -0.328)" fill="#fff" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="img-zoom" transform="translate(-1482 -1344.534)">
+    <circle id="Ellipse_655" data-name="Ellipse 655" cx="22" cy="22" r="22" transform="translate(1482 1344.534)" fill="rgba(35,35,35,0.69)"/>
+    <g id="Mask_Group_68" data-name="Mask Group 68" transform="translate(1493.873 1357.862)" clip-path="url(#clip-path)">
+      <g id="image-gallery" transform="translate(0 0.824)">
+        <g id="Group_1978" data-name="Group 1978" transform="translate(0 2.474)">
+          <g id="Group_1977" data-name="Group 1977" transform="translate(0 3.242)">
+            <path id="Path_5997" data-name="Path 5997" d="M5.153,16.157a3.087,3.087,0,0,1-2.92-2.1L2.2,13.959a3.008,3.008,0,0,1-.143-.894V7.444l-2,6.677a1.873,1.873,0,0,0,1.313,2.272l12.75,3.414a1.891,1.891,0,0,0,.475.061,1.838,1.838,0,0,0,1.782-1.348l.743-2.362Z" transform="translate(0 -7.444)" fill="#fff"/>
+          </g>
+          <path id="Path_5998" data-name="Path 5998" d="M7.483,7.465A1.649,1.649,0,1,0,5.833,5.816,1.651,1.651,0,0,0,7.483,7.465Z" transform="translate(-0.062 -4.167)" fill="#fff"/>
+        </g>
+        <path id="Path_5999" data-name="Path 5999" d="M17.763,1.667H5.395A2.064,2.064,0,0,0,3.333,3.728V12.8a2.064,2.064,0,0,0,2.061,2.061H17.763A2.064,2.064,0,0,0,19.824,12.8V3.728A2.064,2.064,0,0,0,17.763,1.667ZM5.395,3.316H17.763a.412.412,0,0,1,.412.412V9.581l-2.6-3.039a1.477,1.477,0,0,0-1.106-.507,1.442,1.442,0,0,0-1.1.52L10.3,10.231l-1-1a1.447,1.447,0,0,0-2.045,0L4.982,11.511V3.728a.412.412,0,0,1,.412-.412Z" transform="translate(-0.036 -1.667)" fill="#fff"/>
+      </g>
+    </g>
+  </g>
+</svg>

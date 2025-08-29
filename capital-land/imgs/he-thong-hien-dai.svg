@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="51" height="52" viewBox="0 0 51 52">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_451" data-name="Rectangle 451" width="34" height="34" transform="translate(1737 1133)" fill="#fff" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="Group_2068" data-name="Group 2068" transform="translate(-8223 -772)">
+    <path id="Path_6090" data-name="Path 6090" d="M0,0H49a2,2,0,0,1,2,2V52H2a2,2,0,0,1-2-2Z" transform="translate(8223 772)" fill="#171717"/>
+    <g id="Mask_Group_43" data-name="Mask Group 43" transform="translate(6495 -352)" clip-path="url(#clip-path)">
+      <path id="building" d="M31.167,31.733V28.194A2.311,2.311,0,0,0,32.3,26.067c0-1.252-.761-2.267-1.7-2.267s-1.7,1.015-1.7,2.267a2.311,2.311,0,0,0,1.133,2.128v3.539H26.067V14.517l-3.4-1.7v3.05h1.7V17h-1.7v2.267h1.7V20.4h-1.7v2.267h1.7V23.8h-1.7v2.267h1.7V27.2h-1.7v2.267h1.7V30.6h-1.7v1.133H21.533V8.927l-6.8-1.942V9.067H18.7V10.2H14.733v2.267H18.7V13.6H14.733v2.267H18.7V17H14.733v2.267H18.7V20.4H14.733v2.267H18.7V23.8H14.733v2.267H18.7V27.2H14.733v2.267H18.7V30.6H14.733v1.133H13.6V0H3.4V2.267H8.5V3.4H3.4V5.667H8.5V6.8H3.4V9.067H8.5V10.2H3.4v2.267H8.5V13.6H3.4v2.267H8.5V17H3.4v2.267H8.5V20.4H3.4v2.267H8.5V23.8H3.4v2.267H8.5V27.2H3.4v2.267H8.5V30.6H3.4v1.133H0v1.133H34V31.733Zm0,0" transform="translate(1737 1133.567)" fill="#fff"/>
+    </g>
+  </g>
+</svg>
